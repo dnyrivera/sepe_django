@@ -1,6 +1,8 @@
 from django.http import HttpResponse
+from django.shortcuts import redirect, render
 
 from .datos import LIBROS
+from .forms import BookSuggestionForm
 
 
 # Create your views here.
@@ -23,3 +25,17 @@ def available_books(request):
             text += f"<li>{book['titulo']}</li>"
     text += "</ul>"
     return HttpResponse(text)
+
+
+def book_suggestion(request):
+    if request.method == "POST":
+        form = BookSuggestionForm(request.POST)
+        if form.is_valid():
+            return redirect("thanks")
+    else:
+        form = BookSuggestionForm()
+    return render(request, "catalog/suggest.html", {"form": form})
+
+
+def thanks(request):
+    return render(request, "catalog/thanks.html")
