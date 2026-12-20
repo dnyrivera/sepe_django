@@ -7,7 +7,7 @@ from .forms import BookSuggestionForm
 
 # Create your views here.
 def home(request):
-    return HttpResponse(f"<h1>Library - {len(LIBROS)} books in the catalog</h1>")
+    return render(request, "catalog/home.html")
 
 
 def book_list(request):

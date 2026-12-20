@@ -1,6 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Book Suggestion{% endblock title %}
+{% block content %}
 <h1> Book Suggestion </h1>
 <form method="post" novalidate>
     {% csrf_token %}
     {{ form }}
     <button type="submit">Send Suggestion</button>
 </form>
+{% endblock content %}
