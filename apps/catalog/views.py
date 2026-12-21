@@ -1,4 +1,4 @@
-from django.http import HttpResponse
+from django.http import Http404, HttpResponse
 from django.shortcuts import redirect, render
 
 from .datos import LIBROS
@@ -7,15 +7,11 @@ from .forms import BookSuggestionForm
 
 # Create your views here.
 def home(request):
-    return render(request, "catalog/home.html")
+    return render(request, "catalog/home.html", {"books": LIBROS})
 
 
 def book_list(request):
-    text = "<h1>Catalog</h1><ul>"
-    for book in LIBROS:
-        text += f"<li>{book['titulo']}</li>"
-    text += "</ul>"
-    return HttpResponse(text)
+    return render(request, "catalog/book_list.html", {"books": LIBROS})
 
 
 def available_books(request):
@@ -35,6 +31,17 @@ def book_suggestion(request):
     else:
         form = BookSuggestionForm()
     return render(request, "catalog/suggest.html", {"form": form})
+
+
+def book_detail(request, pk):
+    for book in LIBROS:
+        if book["id"] == pk:
+            return render(
+                request,
+                "catalog/book_detail.html",
+                {"book": book},
+            )
+    raise Http404("Book not found")
 
 
 def thanks(request):
