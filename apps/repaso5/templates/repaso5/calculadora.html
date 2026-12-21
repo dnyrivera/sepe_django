@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+<h1>Calculadora de IVA</h1>
+<input type="number" id="precio" step="0.01" placeholder="Precio sin IVA">
+<button type="button" id="calcular">Calcular</button>
+<h3 id="resultado"></h3>
+{% endblock content %}
+{% block scripts %}
+    <script src="{% static 'repaso5/calculadora.js' %}"></script>
+{% endblock scripts %}
+
