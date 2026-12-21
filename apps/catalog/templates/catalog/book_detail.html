@@ -1,11 +1,11 @@
 {% extends "base.html" %}
-{% block title %}{{ book.titulo }}{% endblock title %}
+{% block title %}{{ book.title }}{% endblock title %}
 {% block content %}
-    <h1>{{ book.titulo }}</h1>
-    <p>{{ book.sinopsis|default:"No synopsis yet" }}</p>
-    <p> {{ book.autor }} ({{ book.anio }})</p>
-    <h3>Price: {{ book.precio|floatformat:2 }} € </h3>
-    {% if book.disponible %}
+    <h1>{{ book.title }}</h1>
+    <p>{{ book.synopsis|default:"No synopsis yet" }}</p>
+    <p>Published in {{ book.year }}</p>
+    <h3>Price: {{ book.price|floatformat:2 }} € </h3>
+    {% if book.available %}
         <p>Available</p>
     {% else %}
         <p class="sold-out">Sold Out</p>

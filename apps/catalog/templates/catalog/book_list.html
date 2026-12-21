@@ -10,10 +10,10 @@
 <ul id="book-list">
 {% for book in books %}
     <li class="book"
-        data-title="{{ book.titulo }}"
-        data-available="{{ book.disponible|lower }}">
-        <a href="{% url 'book_detail' book.id %}">{{ book.titulo }}</a> — {{ book.autor }}
-        {% if book.disponible %}
+        data-title="{{ book.title }}"
+        data-available="{{ book.available|lower }}">
+        <a href="{% url 'book_detail' book.id %}">{{ book.title }}</a> —
+        {% if book.available %}
             <span>Available</span>
         {% else %}
             <span class="sold-out" >Sold Out</span>

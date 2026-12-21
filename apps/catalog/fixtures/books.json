@@ -1,0 +1,134 @@
+[
+  {
+    "model": "catalog.book",
+    "pk": 1,
+    "fields": {
+      "title": "Don Quijote de la Mancha",
+      "year": 1605,
+      "price": "19.90",
+      "available": true,
+      "synopsis": "Un hidalgo enloquecido por los libros de caballerías sale a recorrer La Mancha convencido de ser caballero andante."
+    }
+  },
+  {
+    "model": "catalog.book",
+    "pk": 2,
+    "fields": {
+      "title": "Novelas ejemplares",
+      "year": 1613,
+      "price": "12.50",
+      "available": true,
+      "synopsis": "Doce relatos breves de amor, engaño y justicia en la España del siglo XVII."
+    }
+  },
+  {
+    "model": "catalog.book",
+    "pk": 3,
+    "fields": {
+      "title": "La Tribuna",
+      "year": 1883,
+      "price": "9.95",
+      "available": true,
+      "synopsis": "Una joven obrera de una fábrica de tabacos se convierte en la voz de sus compañeras durante la agitación política de su ciudad."
+    }
+  },
+  {
+    "model": "catalog.book",
+    "pk": 4,
+    "fields": {
+      "title": "Los pazos de Ulloa",
+      "year": 1886,
+      "price": "10.50",
+      "available": false,
+      "synopsis": "Un joven sacerdote llega a un viejo pazo gallego y descubre la violencia y las intrigas que dominan a la familia que lo habita."
+    }
+  },
+  {
+    "model": "catalog.book",
+    "pk": 5,
+    "fields": {
+      "title": "Cien años de soledad",
+      "year": 1967,
+      "price": "21.90",
+      "available": true,
+      "synopsis": "La historia de siete generaciones de la familia Buendía en el pueblo imaginario de Macondo."
+    }
+  },
+  {
+    "model": "catalog.book",
+    "pk": 6,
+    "fields": {
+      "title": "Crónica de una muerte anunciada",
+      "year": 1981,
+      "price": "14.90",
+      "available": true,
+      "synopsis": ""
+    }
+  },
+  {
+    "model": "catalog.book",
+    "pk": 7,
+    "fields": {
+      "title": "Rayuela",
+      "year": 1963,
+      "price": "18.50",
+      "available": true,
+      "synopsis": "Un grupo de amigos entre París y Buenos Aires, en una novela que se puede leer en más de un orden."
+    }
+  },
+  {
+    "model": "catalog.book",
+    "pk": 8,
+    "fields": {
+      "title": "Los niños tontos",
+      "year": 1956,
+      "price": "11.90",
+      "available": true,
+      "synopsis": "Relatos en los que la infancia aparece como un mundo de soledad, fantasía y crueldad."
+    }
+  },
+  {
+    "model": "catalog.book",
+    "pk": 9,
+    "fields": {
+      "title": "Los recuerdos del porvenir",
+      "year": 1963,
+      "price": "12.90",
+      "available": true,
+      "synopsis": ""
+    }
+  },
+  {
+    "model": "catalog.book",
+    "pk": 10,
+    "fields": {
+      "title": "Ficciones",
+      "year": 1944,
+      "price": "13.50",
+      "available": false,
+      "synopsis": "Cuentos de laberintos, bibliotecas infinitas y espejos que multiplican la realidad."
+    }
+  },
+  {
+    "model": "catalog.book",
+    "pk": 11,
+    "fields": {
+      "title": "Nada",
+      "year": 1945,
+      "price": "16.90",
+      "available": true,
+      "synopsis": "Una joven llega a Barcelona tras la guerra y encuentra una casa familiar llena de tensiones."
+    }
+  },
+  {
+    "model": "catalog.book",
+    "pk": 12,
+    "fields": {
+      "title": "Primera memoria",
+      "year": 1960,
+      "price": "13.90",
+      "available": true,
+      "synopsis": "En una isla durante la guerra civil, una adolescente descubre la hipocresía y la crueldad del mundo de los adultos."
+    }
+  }
+]
