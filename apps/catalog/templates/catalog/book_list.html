@@ -1,10 +1,17 @@
 {% extends "base.html" %}
+{% load static %}
 {% block title %}Book Catalog {% endblock title %}
 {% block content %}
 <h1>Book Catalog</h1>
-<ul>
+<p>
+    <input type="text" id="filter" placeholder="Filter by title">
+    <button type="button" id="hide-sold-out">Hide sold out</button>
+</p>
+<ul id="book-list">
 {% for book in books %}
-    <li>
+    <li class="book"
+        data-title="{{ book.titulo }}"
+        data-available="{{ book.disponible|lower }}">
         <a href="{% url 'book_detail' book.id %}">{{ book.titulo }}</a> — {{ book.autor }}
         {% if book.disponible %}
             <span>Available</span>
@@ -17,3 +24,6 @@
 {% endfor %}
 </ul>
 {% endblock content %}
+{% block scripts %}
+<script src="{% static 'js/catalog.js' %}"></script>
+{% endblock scripts %}
