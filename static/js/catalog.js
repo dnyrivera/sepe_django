@@ -21,3 +21,28 @@ hideButton.addEventListener("click", function () {
 	});
 	updateNotice();
 });
+
+filterInput.addEventListener("input", function () {
+	const text = filterInput.value.toLowerCase();
+	let visible = 0;
+	document.querySelectorAll(".book").forEach(function (book) {
+		const title = book.dataset.title.toLowerCase();
+		if (title.includes(text)) {
+			book.style.display = "";
+			visible += 1;
+		} else {
+			book.style.display = "none";
+		}
+	});
+
+	const emptyMsg = document.querySelector("#no-results");
+	if (visible === 0 && emptyMsg === null) {
+		const newElement = document.createElement("p");
+		newElement.id = "no-results";
+		newElement.textContent = "No books match that title.";
+		list.after(newElement);
+	}
+	if (visible > 0 && emptyMsg !== null) {
+		emptyMsg.remove();
+	}
+});
