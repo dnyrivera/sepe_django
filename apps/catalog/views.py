@@ -1,3 +1,6 @@
+import time
+
+from django.http import JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 
 from .forms import BookSuggestionForm
@@ -37,6 +40,25 @@ def book_detail(request, pk):
         "catalog/book_detail.html",
         {"book": book},
     )
+
+
+def api_books(request):
+    time.sleep(1)
+    q = request.GET.get("q", "")
+    books = Book.objects.filter(title__icontains=q)
+    data = []
+
+    for book in books:
+        data.append(
+            {
+                "id": book.pk,
+                "title": book.title,
+                "year": book.year,
+                "price": float(book.price),
+                "available": book.available,
+            }
+        )
+    return JsonResponse({"books": data})
 
 
 def thanks(request):

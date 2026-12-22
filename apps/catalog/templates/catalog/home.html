@@ -4,5 +4,50 @@
 <h1>Library</h1>
 <p>We have {{ books|length }} books in the catalog</p>
 <p><a href="{% url 'book_list' %}">Look the Catalog</a></p>
+<p>
+    <input type="text" id="search-input" placeholder="Search for a book">
+    <button type="button" id="search-btn">Search</button>
+</p>
+<div id="results"></div>
 {% endblock content %}
+{% block scripts %}
+<script>
+function renderBooks(books) {
+	if (books.length === 0) {
+		$("#results").text("No books found.");
+		return;
+	}
 
+	const list = $("<ul>");
+
+	$.each(books, function (index, book) {
+		const link = $("<a>")
+			.attr("href", "/books/" + book.id + "/")
+			.text(book.title);
+
+		const statusBadge = $("<span>")
+	    .addClass(book.available ? "available" : "sold-out")
+	    .text(book.available ? "Available" : "Sold Out");
+        const item = $("<li>").append(link).append(" — ").append(statusBadge);
+		list.append(item);
+	});
+
+	$("#results").empty().append(list);
+}
+
+$("#search-btn").click(function () {
+	const query = $("#search-input").val();
+	$("#results").empty().append(
+		$("<p>").addClass("search-loading").text("Searching...")
+	);
+
+	$.getJSON("{% url 'api_books' %}", { q: query }, function (data) {
+		renderBooks(data.books);
+	}).fail(function () {
+		$("#results").empty().append(
+	$("<p>").addClass("search-error").text("Could not complete the search.")
+    );
+	});
+});
+</script>
+{% endblock scripts %}

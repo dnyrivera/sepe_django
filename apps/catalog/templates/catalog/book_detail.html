@@ -6,7 +6,7 @@
     <p>Published in {{ book.year }}</p>
     <h3>Price: {{ book.price|floatformat:2 }} € </h3>
     {% if book.available %}
-        <p>Available</p>
+        <p class="available">Available</p>
     {% else %}
         <p class="sold-out">Sold Out</p>
     {% endif %}

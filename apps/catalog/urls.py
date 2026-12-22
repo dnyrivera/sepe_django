@@ -9,4 +9,5 @@ urlpatterns = [
     path("books/available/", views.available_books, name="available_books"),
     path("suggest/", views.book_suggestion, name="suggest"),
     path("suggest/thanks/", views.thanks, name="thanks"),
+    path("api/books/", views.api_books, name="api_books"),
 ]

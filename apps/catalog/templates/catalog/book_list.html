@@ -14,7 +14,7 @@
         data-available="{{ book.available|lower }}">
         <a href="{% url 'book_detail' book.id %}">{{ book.title }}</a> —
         {% if book.available %}
-            <span>Available</span>
+            <span class="available">Available</span>
         {% else %}
             <span class="sold-out" >Sold Out</span>
         {% endif %}
