@@ -43,7 +43,7 @@ def book_detail(request, pk):
 
 
 def api_books(request):
-    time.sleep(1)
+    time.sleep(0.75)
     q = request.GET.get("q", "")
     books = Book.objects.filter(title__icontains=q)
     data = []
