@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Repaso 7 - Classics {% endblock title %}
+{% block content %}
+    <h1>Classic Books (Before 1900)</h1>
+    <button type="button" id="load-btn">Load Classics</button>
+    <div id="results"></div>
+{% endblock content %}
+{% block scripts %}
+    <script>
+        function renderClassics(books) {
+            if (books.length === 0) {
+                $("#results").text("No classic books found.");
+                return;
+            }
+
+            const list = $("<ul>");
+
+            for (const book of books) {
+                const item = $("<li>").text(book.title);
+                list.append(item);
+            }
+
+            $("#results").empty().append(list);
+        }
+
+        $("#load-btn").click(function() {
+            $("#results").empty().append(
+                $("<p>").addClass("search-loading").text("Loading...")
+            );
+
+            $.getJSON("{% url 'repaso7_api_classics' %}", function(data) {
+                renderClassics(data.books);
+            }).fail(function() {
+                $("#results").empty().append(
+                    $("<p>").addClass("search-error").text("Could not load classic books.")
+                );
+            });
+        });
+    </script>
+{% endblock scripts %}
