@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     # Local Apps
     "apps.catalog",
+    "apps.repaso6",
 ]
 
 MIDDLEWARE = [
