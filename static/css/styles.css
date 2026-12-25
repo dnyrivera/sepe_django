@@ -195,6 +195,19 @@ footer {
 	font-weight: 600;
 }
 
+.errorlist {
+	color: var(--danger);
+	list-style: none;
+	padding-left: 0;
+	margin: 4px 0 8px;
+	font-weight: 600;
+}
+
+.privacy-note {
+	color: var(--muted);
+	font-size: 0.9rem;
+}
+
 @keyframes fillBar {
 	0% {
 		background-size: 0% 100%;
