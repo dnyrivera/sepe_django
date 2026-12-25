@@ -1,10 +1,11 @@
 {% extends "base.html" %}
 {% block title %}Book Suggestion{% endblock title %}
 {% block content %}
-<h1> Book Suggestion </h1>
-<form method="post" novalidate>
-    {% csrf_token %}
-    {{ form }}
-    <button type="submit">Send Suggestion</button>
-</form>
+    <h1>Book Suggestion</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form }}
+        <button type="submit">Send Suggestion</button>
+    </form>
+    <p class="privacy-note">Your e-mail is optional: it's only used to reply to you and is never published.</p>
 {% endblock content %}

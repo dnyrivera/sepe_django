@@ -27,6 +27,7 @@ def book_suggestion(request):
     if request.method == "POST":
         form = BookSuggestionForm(request.POST)
         if form.is_valid():
+            form.save()
             return redirect("thanks")
     else:
         form = BookSuggestionForm()

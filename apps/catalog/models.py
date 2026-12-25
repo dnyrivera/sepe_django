@@ -11,3 +11,15 @@ class Book(models.Model):
 
     def __str__(self) -> str:
         return self.title
+
+
+class BookSuggestion(models.Model):
+    title = models.CharField(max_length=200)
+    author = models.CharField(max_length=100)
+    year = models.PositiveIntegerField()
+    email = models.EmailField(blank=True)
+    comment = models.TextField(blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return self.title
