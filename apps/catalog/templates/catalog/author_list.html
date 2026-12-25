@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Authors List {% endblock title %}
+{% block content %}
+    <h1>Authors</h1>
+    {% for author in authors %}
+        <h2><a href="{% url 'author_detail' author.id %}">{{ author.name }}</a></h2>
+        <p>Nationality : {{ author.nationality|default:"Unknown" }}</p>
+        <ul>
+            {% for book in author.books.all %}
+                <li>
+                    <a href="{% url "book_detail" book.id %}">{{ book.title }}</a>
+                    ({{ book.year }})
+                </li>
+            {% empty %}
+                <li>No books in the catalog</li>
+            {% endfor %}
+        </ul>
+    {% empty %}
+        <p>No authors yet.</p>
+    {% endfor %}
+{% endblock content %}

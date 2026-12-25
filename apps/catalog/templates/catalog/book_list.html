@@ -2,21 +2,23 @@
 {% load static %}
 {% block title %}Book Catalog {% endblock title %}
 {% block content %}
-<h1>Book Catalog</h1>
-<p>
-    <input type="text" id="filter" placeholder="Filter by title">
-    <button type="button" id="hide-sold-out">Hide sold out</button>
-</p>
-<ul id="book-list">
-{% for book in books %}
-    <li class="book"
-        data-title="{{ book.title }}"
-        data-available="{{ book.available|lower }}">
-        <a href="{% url 'book_detail' book.id %}">{{ book.title }}</a> —
+    <h1>Book Catalog</h1>
+    <p>
+        <input type="text" id="filter" placeholder="Filter by title">
+        <button type="button" id="hide-sold-out">Hide sold out</button>
+    </p>
+    <ul id="book-list">
+        {% for book in books %}
+            <li class="book"
+                data-title="{{ book.title }}"
+                data-available="{{ book.available|lower }}">
+                <a href="{% url 'book_detail' book.id %}">{{ book.title }}</a> {% if book.author %}
+                by <a href="{% url 'author_detail' book.author.pk %}">{{ book.author.name }}</a>
+        {% endif %} —
         {% if book.available %}
             <span class="available">Available</span>
         {% else %}
-            <span class="sold-out" >Sold Out</span>
+            <span class="sold-out">Sold Out</span>
         {% endif %}
     </li>
 {% empty %}
@@ -25,5 +27,5 @@
 </ul>
 {% endblock content %}
 {% block scripts %}
-<script src="{% static 'js/catalog.js' %}"></script>
+    <script src="{% static 'js/catalog.js' %}"></script>
 {% endblock scripts %}
