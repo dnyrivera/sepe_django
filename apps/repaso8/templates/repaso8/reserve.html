@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %} Repaso 8 - ModelForms & Server Validation {% endblock title %}
+{% block content %}
+    <h1>Reserve a Book</h1>
+    <form method="post" novalidate>
+        {% csrf_token %}
+        {{ form }}
+        <button type="submit">Submit</button>
+    </form>
+{% endblock content %}
