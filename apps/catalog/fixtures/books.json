@@ -7,7 +7,8 @@
       "year": 1605,
       "price": "19.90",
       "available": true,
-      "synopsis": "Un hidalgo enloquecido por los libros de caballerías sale a recorrer La Mancha convencido de ser caballero andante."
+      "synopsis": "Un hidalgo enloquecido por los libros de caballerías sale a recorrer La Mancha convencido de ser caballero andante.",
+      "author": 1
     }
   },
   {
@@ -18,7 +19,8 @@
       "year": 1613,
       "price": "12.50",
       "available": true,
-      "synopsis": "Doce relatos breves de amor, engaño y justicia en la España del siglo XVII."
+      "synopsis": "Doce relatos breves de amor, engaño y justicia en la España del siglo XVII.",
+      "author": 1
     }
   },
   {
@@ -29,7 +31,8 @@
       "year": 1883,
       "price": "9.95",
       "available": true,
-      "synopsis": "Una joven obrera de una fábrica de tabacos se convierte en la voz de sus compañeras durante la agitación política de su ciudad."
+      "synopsis": "Una joven obrera de una fábrica de tabacos se convierte en la voz de sus compañeras durante la agitación política de su ciudad.",
+      "author": 2
     }
   },
   {
@@ -40,7 +43,8 @@
       "year": 1886,
       "price": "10.50",
       "available": false,
-      "synopsis": "Un joven sacerdote llega a un viejo pazo gallego y descubre la violencia y las intrigas que dominan a la familia que lo habita."
+      "synopsis": "Un joven sacerdote llega a un viejo pazo gallego y descubre la violencia y las intrigas que dominan a la familia que lo habita.",
+      "author": 2
     }
   },
   {
@@ -51,7 +55,8 @@
       "year": 1967,
       "price": "21.90",
       "available": true,
-      "synopsis": "La historia de siete generaciones de la familia Buendía en el pueblo imaginario de Macondo."
+      "synopsis": "La historia de siete generaciones de la familia Buendía en el pueblo imaginario de Macondo.",
+      "author": 3
     }
   },
   {
@@ -62,7 +67,8 @@
       "year": 1981,
       "price": "14.90",
       "available": true,
-      "synopsis": ""
+      "synopsis": "",
+      "author": 3
     }
   },
   {
@@ -73,7 +79,8 @@
       "year": 1963,
       "price": "18.50",
       "available": true,
-      "synopsis": "Un grupo de amigos entre París y Buenos Aires, en una novela que se puede leer en más de un orden."
+      "synopsis": "Un grupo de amigos entre París y Buenos Aires, en una novela que se puede leer en más de un orden.",
+      "author": 4
     }
   },
   {
@@ -84,7 +91,8 @@
       "year": 1956,
       "price": "11.90",
       "available": true,
-      "synopsis": "Relatos en los que la infancia aparece como un mundo de soledad, fantasía y crueldad."
+      "synopsis": "Relatos en los que la infancia aparece como un mundo de soledad, fantasía y crueldad.",
+      "author": 8
     }
   },
   {
@@ -95,7 +103,8 @@
       "year": 1963,
       "price": "12.90",
       "available": true,
-      "synopsis": ""
+      "synopsis": "",
+      "author": 5
     }
   },
   {
@@ -106,7 +115,8 @@
       "year": 1944,
       "price": "13.50",
       "available": false,
-      "synopsis": "Cuentos de laberintos, bibliotecas infinitas y espejos que multiplican la realidad."
+      "synopsis": "Cuentos de laberintos, bibliotecas infinitas y espejos que multiplican la realidad.",
+      "author": 6
     }
   },
   {
@@ -117,7 +127,8 @@
       "year": 1945,
       "price": "16.90",
       "available": true,
-      "synopsis": "Una joven llega a Barcelona tras la guerra y encuentra una casa familiar llena de tensiones."
+      "synopsis": "Una joven llega a Barcelona tras la guerra y encuentra una casa familiar llena de tensiones.",
+      "author": 7
     }
   },
   {
@@ -128,7 +139,8 @@
       "year": 1960,
       "price": "13.90",
       "available": true,
-      "synopsis": "En una isla durante la guerra civil, una adolescente descubre la hipocresía y la crueldad del mundo de los adultos."
+      "synopsis": "En una isla durante la guerra civil, una adolescente descubre la hipocresía y la crueldad del mundo de los adultos.",
+      "author": 8
     }
   }
 ]

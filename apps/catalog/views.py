@@ -4,7 +4,7 @@ from django.http import JsonResponse
 from django.shortcuts import get_object_or_404, redirect, render
 
 from .forms import BookSuggestionForm
-from .models import Book
+from .models import Author, Book
 
 
 # Create your views here.
@@ -64,3 +64,13 @@ def api_books(request):
 
 def thanks(request):
     return render(request, "catalog/thanks.html")
+
+
+def author_list(request):
+    authors = Author.objects.all()
+    return render(request, "catalog/author_list.html", {"authors": authors})
+
+
+def author_detail(request, pk):
+    author = get_object_or_404(Author, pk=pk)
+    return render(request, "catalog/author_detail.html", {"author": author})

@@ -10,4 +10,6 @@ urlpatterns = [
     path("suggest/", views.book_suggestion, name="suggest"),
     path("suggest/thanks/", views.thanks, name="thanks"),
     path("api/books/", views.api_books, name="api_books"),
+    path("authors/", views.author_list, name="author_list"),
+    path("authors/<int:pk>/", views.author_detail, name="author_detail"),
 ]

@@ -1,0 +1,66 @@
+[
+  {
+    "model": "catalog.author",
+    "pk": 1,
+    "fields": {
+      "name": "Miguel de Cervantes",
+      "nationality": "Spanish"
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 2,
+    "fields": {
+      "name": "Emilia Pardo Bazán",
+      "nationality": "Spanish"
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 3,
+    "fields": {
+      "name": "Gabriel García Márquez",
+      "nationality": "Colombian"
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 4,
+    "fields": {
+      "name": "Julio Cortázar",
+      "nationality": "Argentine"
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 5,
+    "fields": {
+      "name": "Elena Garro",
+      "nationality": "Mexican"
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 6,
+    "fields": {
+      "name": "Jorge Luis Borges",
+      "nationality": "Argentine"
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 7,
+    "fields": {
+      "name": "Carmen Laforet",
+      "nationality": "Spanish"
+    }
+  },
+  {
+    "model": "catalog.author",
+    "pk": 8,
+    "fields": {
+      "name": "Ana María Matute",
+      "nationality": "Spanish"
+    }
+  }
+]

@@ -2,9 +2,14 @@
 {% block title %}{{ book.title }}{% endblock title %}
 {% block content %}
     <h1>{{ book.title }}</h1>
+    {% if book.author %}
+        <p>
+            Author: <a href="{% url 'author_detail' book.author.pk %}">{{ book.author.name }}</a>
+        </p>
+    {% endif %}
     <p>{{ book.synopsis|default:"No synopsis yet" }}</p>
     <p>Published in {{ book.year }}</p>
-    <h3>Price: {{ book.price|floatformat:2 }} € </h3>
+    <h3>Price: {{ book.price|floatformat:2 }} €</h3>
     {% if book.available %}
         <p class="available">Available</p>
     {% else %}
