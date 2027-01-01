@@ -39,7 +39,7 @@ class BookSuggestionForm(forms.ModelForm):
         email = cleaned_data.get("email")
         confirm = cleaned_data.get("confirm_email")
 
-        if email and email != confirm:
+        if email != confirm:
             raise forms.ValidationError("Email addresses don't match")
 
         return cleaned_data
