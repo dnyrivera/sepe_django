@@ -21,7 +21,11 @@ source .venv/bin/activate
 # 3. Install dependencies
 pip install -r requirements.txt
 
-# 4. Run system check and development server
+# 4. Create the database and load the sample data
+python3 manage.py migrate
+python3 manage.py loaddata authors books
+
+# 5. Run system check and development server
 python3 manage.py check
 python3 manage.py runserver
 ```
